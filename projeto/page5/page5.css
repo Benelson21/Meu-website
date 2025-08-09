@@ -1,0 +1,243 @@
+body{
+    display: flex;
+    justify-content: center;
+    background-color:#1C1C1C;
+    gap:20px;
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height:840px;
+    width:400px;
+    border: solid white 1px;
+}
+
+h1{
+    color:white;
+}
+.quadradopai{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:260px;
+    width:380px;
+    border: solid white 1px;
+    border-top:none;
+    border-left:none;
+    border-right:none;
+}
+.quadradopai h1{
+    color: white;
+    font-size: 35px;  
+}
+.quadradopai p{
+    color: white;
+    font-weight: bold;
+    font-style: italic;
+    font-family: sans-serif;
+}
+.quadrado2{
+    display: flex;
+    align-items: center;
+    height:510px;
+    width:380px;
+}
+
+.text{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:500px;
+    width:100px;
+    border: solid white 1px;
+    border-top: none;
+    border-left: none;
+    border-bottom: none;
+}
+.text h2{
+    color: white;
+    font-size:25px;
+    writing-mode:sideways-lr;
+
+}
+.invis{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+      height:510px;
+    width:380px;
+}
+.cubo{
+    height:220px;
+    width:290px;
+    border: solid white 1px;
+    border-top: none;
+    border-left: none;
+    border-right:none;
+}
+.cubo h1{
+    color: white;
+    font-size: 40px;
+    font-style:normal;
+}
+.cubo h2{
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+}
+.cubo2{
+    height:220px;
+    width:290px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+.cubo2 h2{
+    color: white;
+    font-size: 30px;
+}
+.cubo2 P{
+    color: white;
+    font-weight: bold;
+    font-size:15px;
+}
+.cubo3{
+    height: 80px;
+    width: 290px;
+
+}
+.cubo3 p{
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+}
+section{
+    display: flex;
+    justify-content: center;
+    height:840px;
+    width:850px;
+    border: solid rgb(60, 60, 60) 1px;
+    gap: 30px;
+    border-left: none;
+}
+
+.perfil{
+    height:180px;
+    width: 180px;
+    border-radius: 50%;
+    margin-top: 40px;
+    border: solid black 1px;
+    background-image: url(./imag/germano.jpg);
+    background-size: cover;
+}
+
+.paragrafo{
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    height:795px;
+    width:290px;
+    color: white;
+}
+.paragrafo p{
+    font-size: 15px;
+}
+
+.paragrafo h2{
+    color: red;
+    font-size: 30px;
+    margin-top: 50px;
+    margin-right: auto;
+}
+.paragrafo2 button{
+    color:red;
+    border:none;
+    background-color:#1C1C1C;
+}
+strong{
+    font-size: 30px;
+}
+
+.paragrafo2 {
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    height:830px;
+    width:300px;
+    color: white;
+
+}
+.paragrafo2 h2{
+    color: red;
+     font-size: 30px;
+    margin-top: 50px;
+    margin-right: auto;
+}
+
+
+.bio{
+    height:180px;
+    width: 180px;
+    border-radius: 50%;
+    margin-top: 40px;
+    border: solid black 1px;
+    background-image: url(./imag/ian\ oliveira.jpeg);
+    background-position: center;
+    background-size: cover;
+ 
+}
+
+
+.ultimo-paragrafo{
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    height:830px;
+    width:340px;
+    color: white;
+}
+
+.ultimo-paragrafo button{
+    color: red;
+    border:none;
+    background-color:#1C1C1C;
+
+}
+.imagem{
+     height:180px;
+    width: 180px;
+    border-radius: 50%;
+    border: solid black 1px;
+    margin-top: 40px;
+    background-image: url(./imag/dione.jpeg);
+    background-position: center;
+    background-size: cover;
+    
+}
+
+.ultimo-paragrafo p{
+    font-size: 15px;
+}
+.ultimo-paragrafo h2{
+    color: red;
+     font-size: 30px;
+    margin-top: 50px;
+    margin-right: auto;
+}
+.limitado {
+  max-height: 100px; /* ajuste conforme necessário */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.expandido {
+  max-height: none;
+  overflow: visible;
+}

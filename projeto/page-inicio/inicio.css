@@ -1,0 +1,160 @@
+body{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    background-color:black;
+    flex-wrap: wrap;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80px;
+    width:100%;
+    gap:50px;
+    font-weight: bold;
+    color: white;
+    font-family: sans-serif;
+    border: solid rgb(60, 60, 60) 1px;
+}
+a{
+    color:white;
+    font-size: 15px;
+    text-decoration: none;
+
+}
+.card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width:250px;
+    background-color: #1C1C1C;
+    border: solid rgb(60, 60, 60) 1px;
+
+}
+.card2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width:250px;
+    background-color: #1C1C1C;
+    border: solid rgb(60, 60, 60) 1px;
+
+}
+
+.card3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width:250px;
+    background-color: #1C1C1C;
+    border: solid rgb(60, 60, 60) 1px;
+
+}
+
+.card4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width:250px;
+    background-color: #1C1C1C;
+    border: solid rgb(60, 60, 60) 1px;
+
+}
+button{
+    border:none;
+    color: white;
+    font-size:15px;
+    font-weight: bold;
+    background-color: #1C1C1C;
+
+}
+section{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 650px;
+    width:100%;
+    flex-wrap: wrap;
+   
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    width:590px;
+}
+h2{
+    color: white;
+}
+.informs{
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 220px;
+    width:420px;
+    border: solid rgb(60, 60, 60) 1px;
+    border-radius: 5px;
+    background-color: #1C1C1C;
+}
+label{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+.informs button{
+    font-size:17px;
+    color: red;
+}
+.linha{
+    width:220px;
+    height:30px;
+    border:solid  #1C1C1C 4px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+
+
+}
+.container{
+    display: flex;
+    padding: 20px;
+    height: 400px;
+    width:590px;
+    color: white;
+    border-radius: 5PX;
+    background-color: #1C1C1C;
+    border: solid rgb(60, 60, 60) 1px;
+}
+.imagem{
+    height:140px;
+    width:140px;
+    border-radius:50%;
+    border: solid white 1px;
+    background-image: url(./imagem/program.jpg);
+    background-position: center;
+    background-size: contain;
+    background-size: cover;
+}
+.paragrafo{
+    height: 300px;
+    width: 300px;
+    padding:15px;
+}
+
+strong{
+    font-size:80px;
+    font-family: initial;
+}
+.paragrafo p {
+    font-size: 20px;
+    font: normal arial;
+}

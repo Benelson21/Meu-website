@@ -1,0 +1,68 @@
+body{
+    background-color: black;
+}
+a{
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+section{
+    height:700px;
+    width:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    background-color: rgb(30, 30, 30);
+}
+
+.container{
+    height:45vh;
+    width:90vh;
+    margin-top: 30px;
+    margin-left:30px;
+     background-image: url(./img/aprendizado.jpeg);
+    background-position: center;
+    background-size: cover;
+}
+
+.content{
+    display: flex;
+    gap:5px;
+    height:45vh;
+    width:90vh;
+    margin-top: 30px;
+    margin-right: 30px;
+}
+.content2{
+    height:45vh;
+    width:90vh;
+    margin-top: 30px;
+    margin-right: 30px;
+     background-image: url(./img/amg.jpeg);
+    background-position: center;
+    background-size: contain;
+}
+.container2{
+    display: flex;
+    height:45vh;
+    width:90vh;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+h1{
+    color: white;
+    font-family: sans-serif;
+    font-size: 20px;
+}
+h2{
+    font-family: sans-serif;
+    color:WHITE;
+}
+p{
+    font-family: sans-serif;
+    color: white;
+
+}

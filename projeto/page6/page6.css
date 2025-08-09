@@ -1,0 +1,64 @@
+body{
+    display: flex;
+    justify-content: center;
+    background-color:#1C1C1C;
+
+}
+section{
+    height:1090px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#1C1C1C;
+
+}
+
+.container{
+    height: 1000px;
+    width: 500px;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #b2b2b2;
+}
+
+.content{
+    height:200px;
+    width: 400px;
+    display: flex;
+    gap:30px;
+    align-items: center;
+}
+
+.imagem{
+    height:160px;
+    width: 160px;
+    border: solid black 1px;
+    border-radius: 50%;
+    background-image: url(./imagem/programador-PJ.jpg);
+    background-position: center;
+    background-size: cover;
+}
+h1{
+    font-size:25px;
+}
+strong{
+    font-size:50px;
+}
+a{
+    color:red;
+    font-weight: bold;
+    text-decoration: none;
+}
+p{
+    font-style: italic;
+}
+.biografia{
+    height: 750px;
+    width: 400px;
+    text-align: center;
+
+}
